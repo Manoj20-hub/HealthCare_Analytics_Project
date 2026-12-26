@@ -14,6 +14,9 @@ I'm excited to share my **Healthcare Analytics Dashboard**, built using Microsof
 
 # 🛠️ Tools & Technologies
 - Microsoft Power BI
+- Python
+- Pandas , Numpy
+- Excel
 - Data Visualization
 - Data Analysis
 - Interactive Dashboard Design
