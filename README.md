@@ -23,4 +23,4 @@ To transform healthcare data into meaningful insights that help understand patie
 This project helped me improve my skills in data visualization, analytical thinking, and dashboard development.
 
 # Dashboard Image
-!Dashboard(https://github.com/Manoj20-hub/HealthCare_Analytics_Project/blob/main/Dashboard.png)
+![Dashboard](https://github.com/Manoj20-hub/HealthCare_Analytics_Project/blob/main/Dashboard.png)
